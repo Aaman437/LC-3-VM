@@ -1,0 +1,11 @@
+// Symbol table
+// Scope level 0:
+//	Symbol Name       Page Address
+//	----------------  ------------
+//	PASS              300A
+//	DONE              300C
+//	PTR               300D
+//	STORAGE           300E
+//	PASS_MSG          300F
+//	FAIL_MSG          301B
+

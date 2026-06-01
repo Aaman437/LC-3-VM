@@ -1,0 +1,10 @@
+// Symbol table
+// Scope level 0:
+//	Symbol Name       Page Address
+//	----------------  ------------
+//	PASS              3007
+//	SUBROUTINE        300A
+//	DONE              300C
+//	PASS_MSG          300D
+//	FAIL_MSG          3019
+
