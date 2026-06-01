@@ -141,7 +141,7 @@ The loader doesn't check if the file is a valid LC-3 object file. It just reads 
 │       ├── LD_ST/          # Tests PC-relative load and store
 │       └── TRAPS/          # Tests TRAP routines (PUTS, OUT, GETC, HALT)
 └── README.md
-
+```
 ---
 
 ## What I Learned
